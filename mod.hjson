@@ -1,0 +1,7 @@
+name: "custom-units"
+displayName: "Custom Units"
+author: "Mohammed The Awesome"
+description: "Custom unit labels"
+version: "1.0"
+minGameVersion: 160
+"hidden": true
