@@ -1,7 +1,7 @@
 name: "custom-units"
 displayName: "Custom Units"
 author: "Mohammed The Awesome"
-description: "Custom unit labels with some jokes and chaos here and there!"
-version: "1.1"
+description: "Custom unit labels with some jokes and chaos here and there! [WARNING| BLEEDING EDGE BUILDS AREN'T COMPLETE AND HAVE BUGS |WARNING]"
+version: "1.2 Bleeding Edge"
 minGameVersion: 160
 "hidden": true
